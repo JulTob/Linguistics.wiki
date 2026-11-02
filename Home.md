@@ -58,14 +58,9 @@ Comparing models of the same phenomenon helps make those distinctions
 visible. A useful model can omit an important aspect when that aspect
 does not answer the question we are currently investigating.
 
-This example is an original teaching illustration. It applies the book's
-modelling distinctions; it is not one of its worked examples or a complete
-theory of natural language.
 
-## Sources
+## Sources & Inspiration
 
 Solomon Marcus, Edmond Nicolau and Sorin Stati, _Introducción en la
 lingüística matemática_, translated by Ramon Cerdá, Editorial Teide,
-1978. Chapter 3, especially §§3.1–3.5, printed pp. 75–79, and §3.7,
-printed pp. 82–83. In the supplied 406-page PDF these correspond to
-PDF pp. 92–96 and 99–100.
+1978. Chapter 3, especially §§3.1–3.5, and §3.7. 
